@@ -1,0 +1,13 @@
+# --- WEBSITE SETTINGS ---
+saucedemo:
+  url: https://www.saucedemo.com/
+
+# --- DATABASE SETTINGS ---
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  datasource:
+    url: jdbc:mysql://localhost:3306/saucedemo?useUnicode=true&characterEncoding=utf8&connectionTimeZone=UTC&serverTimezone=UTC&allowPublicKeyRetrieval=true&useSSL=false
+    username: root
+    password:
